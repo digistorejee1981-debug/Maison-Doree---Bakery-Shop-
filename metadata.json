@@ -1,0 +1,6 @@
+{
+  "name": "Maison Dorée — Luxury Artisanal Bakery",
+  "description": "Freshly baked luxury cakes, laminated pastries, sourdough breads, and artisanal desserts crafted with Belgian chocolate and Normandy butter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
